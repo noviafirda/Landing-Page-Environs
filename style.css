@@ -1,0 +1,1055 @@
+:root {
+    --green: #28a745;
+        
+}
+        
+/* Navbar */
+#mainHeader {
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    z-index: 1050;
+    transition: all 0.4s ease-in-out;
+    background: white;
+    border-radius: 8px;
+    overflow: visible;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+#mainHeader.scrolled {
+    top: 0;
+    width: 100%;
+    border-radius: 0;
+}
+
+.topbar {
+    background-color:#082b05;
+    color: white;
+    font-size: 13px;
+    padding: 8px 25px;
+    transition: all 0.3s ease;
+}
+
+#mainHeader.scrolled .topbar {
+    margin-top: -40px;
+    opacity: 0;
+}
+
+.navbar { 
+    padding: 15px 25px; 
+    background: white; 
+}
+
+.navbar-brand { 
+    color: #12c08c; 
+    font-weight: 700; 
+    font-size: 26px; 
+}
+
+.btn1 { 
+    background-color: #138d38; 
+    color: white; 
+    border-radius: 0; 
+    padding: 8px 20px; 
+    font-weight: 600; 
+    text-decoration: none; }
+
+/* Hero Carousel (2) */
+.carousel-item img {
+    height: 100vh;
+    object-fit: cover;
+    filter: brightness(0.6);
+}
+
+/* Caption di tengah */
+.carousel-caption {
+    top: 50%;
+    transform: translateY(-50%);
+    bottom: initial;
+    text-align: center;
+}
+
+/* Judul besar */
+.carousel-caption h1 {
+    font-size: 1rem; /* bisa ubah ke 4rem kalau mau lebih besar */
+    font-weight: 500;
+    line-height: 3.5;
+    letter-spacing: 3px;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+
+.carousel-caption h2 {
+    max-width: 800px;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+}
+
+/* Subjudul */
+.carousel-caption p {
+    font-size: 1.2rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.carousel-caption a {
+    background: #138d38;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: 500;    
+    border: none;
+    margin: 30px 0;
+    border-radius: 0;
+    transition: all 0.3s ease;
+}
+
+/* About Us (3) */
+.btn-hero:hover {
+    background-color: #16ce35;
+    color: white;
+    padding: 15px 35px;
+    font-weight: 600;
+    border-radius: 4px;
+    text-transform: capitalize;
+}
+
+.btn-hero:hover {
+    background-color: white;
+    color: #4CAF50;
+}
+
+/* Custom Dots/Indicators */
+.carousel-indicators [button] {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 0 5px;
+}
+/* Container Kotak Hijau Muda */
+.about-tabs-container {
+    background-color: #c6fdb8;
+    border-radius: 0;
+}
+
+/* Style Tombol Tab (About, Mission, Vision) */
+.about-tabs-container .nav-pills .nav-link {
+    background-color: #ffffff;
+    color: grey;
+    border-radius: 0;
+    padding: 8px 25px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Saat Tab Aktif */
+.about-tabs-container .nav-pills .nav-link.active {
+    background-color: #144114;
+    color: #ffffff;
+    border-color: #032503;
+}
+
+/* Judul Kecil di dalam kotak (TENTANG KAMI) */
+.tab-pane h6 {
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: #0d3017;
+    margin-bottom: 10px;
+}
+
+/* Tombol Read More di dalam kotak */
+.btn-readmore {
+    background-color: #138d38;
+    color: white;
+    border: none;
+    font-size: 12px;
+    padding: 8px 20px;
+    border-radius: 0;
+    font-weight: 600;
+}
+
+.btn-readmore:hover {
+    background-color: #388E3C;
+}
+
+.about-img-wrapper {
+    width: 600px;
+    height: -50px;
+    border-radius: 0;
+}
+
+/* FEATURE CARDS (4)----*/
+.feature-section {
+    background: #f5f5f5;
+    padding: 80px 0;
+}
+
+/* TITLE */
+.sub-title {
+    color: #59c598;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.title {
+    color: #053a10;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* IMAGE BOX */
+.img-box {
+    position: relative;
+    overflow: hidden;
+}
+
+.img-box img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* TEXT DI GAMBAR */
+.img-text {
+    position: absolute;
+    bottom: 10px;
+    left: 15px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* OVERLAY */
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+/* BUTTON DI HOVER */
+.overlay a {
+    background: #28a745;
+    color: white;
+    padding: 8px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* HOVER */
+.img-box:hover .overlay {
+    opacity: 1;
+}
+
+/* TEXT BAWAH */
+.feature-item p {
+    font-size: 14px;
+    margin-top: 15px;
+    color: #666;
+}
+
+/* BUTTON BAWAH */
+.btn-main {
+    background: #28a745;
+    color: white;
+    padding: 10px 30px;
+}
+
+.btn-main:hover {
+    background: #218838;
+}
+
+
+/* SERVICE (5A)--- */
+.services-section {
+    background: #f5f5f5;
+    padding: 100px 0 60px;
+    position: relative;
+}
+
+/* JUDUL */
+.sub-title {
+    color: #117e63;
+    letter-spacing: 1px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.main-title1 {
+    color: #032503;
+    font-weight: 0;
+    margin-bottom: 60px;
+    font-family: Verdana;
+}
+
+/* CARD WRAPPER (BIAR NAIK KE ATAS) */
+.card-wrapper {
+    margin-top: -50px;
+    position: relative;
+}
+
+/* CARD */
+.service-card {
+    position: relative;
+    overflow: hidden;
+    height: 350px;
+}
+
+/* IMAGE */
+.service-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    position: relative;
+    z-index: 0;
+}
+
+/* OVERLAY */
+.service-card .overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(115, 11, 235, 0.5);
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+}
+
+/* TEXT */
+.service-card .content {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    z-index: 2;
+}
+
+.service-card span {
+    color: #28a745;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.service-card h3 {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 0px;
+}
+
+.service-card p {
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.service-card small {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+/* BUTTON */
+.btn-main {
+    background: #28a745;
+    color: white;
+    padding: 10px 30px;
+    text-align: center;
+    border-radius: 0%;
+}
+
+.btn-main:hover {
+    background: #0a0a0a;
+}
+
+/* ACHIEVEMENT (5B) */
+.achievements {
+  position: relative;
+  min-height: 100vh;
+  background: url('https://images.pexels.com/photos/5439460/pexels-photo-5439460.jpeg') center/cover no-repeat;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.55);
+}
+
+.card-box {
+  border: 1px solid rgba(255,255,255,0.5);
+  padding: 60px;
+  transition: 0.3s;
+}
+
+.card-box i {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.card-box h6 {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.card-box span {
+  color: #407757;
+  border: 1px dotted white;
+  padding: 5px 40px;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.card-box:hover {
+  transform: translateY(-5px);
+  border-color: #407757;
+}
+
+.achievements button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 0;
+}
+
+/* COBACOBA 5C */
+/* ============= Recent Causes ============= */
+.causes {
+    text-align: center;
+    padding: 80px 20px;
+    background: #f5f5f5;
+}
+
+.causes h5 {
+    color: #4CAF50;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.causes h2 {
+    margin: 10px 0;
+    font-weight: 700;
+}
+
+.causes .desc {
+    max-width: 600px;
+    margin: auto;
+    color: #666;
+    font-size: 14px;
+}
+
+/* CONTAINER */
+.causes .card-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.causes .card {
+    width: 270px;
+    height: 480px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    border: none;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.causes .card:hover {
+    transform: translateY(-8px);
+}
+
+/* IMAGE */
+.causes .img-box {
+    position: relative;
+}
+
+.causes .img-box img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* BADGE */
+.causes .badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #4CAF50;
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 11px;
+    border-radius: 0;
+    font-weight: 600;
+}
+
+/* INFO (GOAL & RAISED) */
+.causes .info {
+    position: absolute;
+    bottom: 20px;
+    left: 10px;
+    right: 10px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* PROGRESS BAR */
+.causes .progress {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: rgba(255,255,255,0.3);
+}
+
+.causes .progress-bar {
+    height: 100%;
+    background: #03290d; 
+}
+
+/* CONTENT */
+.causes .card-content {
+    background: #2e7d32;
+    color: #fff;
+    padding: 20px 15px;
+    text-align: left;
+    border-radius: 0;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* TITLE */
+.causes .card-content h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* TEXT */
+.causes .card-content p {
+    font-size: 13px;
+    margin-bottom: 15px;
+    color: #e0e0e0;
+    min-height: 60px; /* biar rata */
+}
+
+.causes .card-content button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    font-size: 11px;
+    border-radius: 3px;
+    font-weight: 600;
+    transition: 0.3s;
+
+    width: auto;
+    display: inline-block;
+
+    align-self: flex-start; /* 🔥 INI KUNCI NYA */
+}
+
+/* CADANGAN NO 6 */
+.card-group .card {
+    margin: 0;
+    border-radius: 0;
+}
+
+.card {
+    border: none;
+    margin: 0;
+    border-radius: 0;
+}
+/* Title */
+.section-title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.section-title h5 {
+    color: #59b180;
+    letter-spacing: 2px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.section-title h2 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Card */
+.event-card {
+    border: none;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: none;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Image */
+.event-img {
+    position: relative;
+}
+
+.event-img img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* Body */
+.event-body {
+    background: #0a5723;
+    color: white;
+    padding: 20px;
+}
+
+.event-info {
+    font-size: 13px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.event-info i {
+    margin-right: 5px;
+}
+
+.event-title {
+    color: #0a0a0a;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.event-desc {
+    font-size: 13px;
+    opacity: 0.9;
+    margin-bottom: 15px;
+}
+
+/* Button */
+.btn-read {
+    background: #377e39;
+    border: none;
+    border-radius: 0;
+    padding: 6px 15px;
+    font-size: 13px;
+    color: white;
+}
+
+.btn-read:hover {
+    background: #66bb6a;
+}
+
+/* Arrow */
+.arrow-btn {
+    width: 35px;
+    height: 35px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+}
+
+/* 7 LATEST NEW--- */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Section */
+.news-section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.news-subtitle {
+    color: #2e8b57;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.news-title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+/* Card */
+.news-card {
+    border: 1px solid #eee;
+    border-radius: 0;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.news-card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Overlay tanggal */
+.img-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 12px 15px;
+            background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+        }
+
+/* Body */
+.card-body h5 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.card-body p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Button */
+.btn-read3 {
+    background: #2e8b57;
+    color: #fff;
+    border-radius: 0;
+    padding: 8px 20px;
+    font-size: 14px;
+}
+
+.btn-read:hover {
+    background: #256f47;
+}
+
+/* 8  GALERI FOTO----- */
+/* Gallery */
+        /* Text bawah tengah */
+.caption {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    z-index: 2;
+}
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 0;
+}
+.gallery-item img {
+    transition: transform 0.4s ease;
+}
+.gallery-item:hover img {
+    transform: scale(1.15);
+}
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(45, 49, 46, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: all 0.3s;
+}
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+/* 9 VOLUNTER (9)---- */
+.volunteer-section {
+    background-color: #c6fdb8;
+    position: relative;
+}
+
+/* Grid Kartu Relawan */
+.volunteer-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.volunteer-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.volunteer-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 60%, transparent 100%);
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    transition: all 0.4s ease;
+}
+
+.volunteer-info {
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+    text-align: center;
+}
+
+.volunteer-name {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.volunteer-role {
+    font-size: 14px;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.social-icons {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+    text-align: center;
+}
+
+.social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background-color: #fff;
+    color: #333;
+    border-radius: 50%;
+    margin-right: 8px;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: #5cb85c;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* Efek Hover */
+.volunteer-card:hover .volunteer-info {
+    transform: translateY(0);
+}
+
+.volunteer-card:hover .social-icons {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.volunteer-card:hover .volunteer-overlay {
+    background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.4) 60%, transparent 100%);
+}
+
+/* Konten Kanan */
+.content-subtitle {
+    color: #318557;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.content-title {
+    color: #053a10;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.content-desc {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.benefit-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.benefit-list li {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.benefit-list .bi-check {
+    color: #3f7960;
+    font-size: 20px;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+.btn-join {
+    background-color: #348034;
+    color: #fff;
+    border-radius: 0;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+}
+
+.btn-join:hover {
+    background-color: #4cae4c;
+    color: #fff;
+}
+
+/* Back to Top */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    background-color: #5cb85c;
+    color: #fff;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    z-index: 99;
+}
+
+.back-to-top:hover {
+    background-color: #4cae4c;
+    color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .content-title {
+        font-size: 26px;
+    }
+    .volunteer-card img {
+        height: 220px;
+    }
+}
+
+
+/* 10 FOOTER (10) */
+/* Footer utama */
+.footer{
+    background-color:#111;
+    color:#ccc;
+    padding:60px 0 20px;
+    font-size:14px;
+}
+
+/* Judul */
+.footer h5{
+    color:#fff;
+    margin-bottom:20px;
+}
+
+/* List */
+.footer ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer ul li{
+    margin-bottom:10px;
+}
+
+/* Newsletter */
+.newsletter input{
+    border:none;
+    padding:10px;
+    width:65%;
+}
+
+.newsletter button{
+    background:#28a745;
+    border:none;
+    color:#fff;
+    padding:10px 15px;
+}
+
+/* Gallery */
+.gallery img{
+    width:100%;
+    height:60px;
+    object-fit:cover;
+}
+
+/* Footer bawah */
+.footer-bottom{
+    border-top:1px solid #333;
+    margin-top:40px;
+    padding-top:15px;
+    font-size:13px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Icon sosial */
+.social i{
+    margin:0 8px;
+    cursor:pointer;
+}
+
+/* Tombol kanan */
+.to-top{
+    background:#28a745;
+    width:35px;
+    height:35px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+}
